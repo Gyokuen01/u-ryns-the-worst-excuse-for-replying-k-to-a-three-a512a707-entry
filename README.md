@@ -1,8 +1,8 @@
 # The Worst Excuse for Replying "k" to a Three-Paragraph Message
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
-[![one line](https://img.shields.io/badge/output-one%20line-brightgreen)](./main.ts)
-[![chars](https://img.shields.io/badge/length-148%20chars-blue)](./main.ts)
+[![make.fun · u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
+[![rank](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/Gyokuen01/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707-entry/rank.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
+[![reward](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/Gyokuen01/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707-entry/reward.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707) — write the funniest one-line excuse for replying "k" to a three-paragraph message. One line only, up to 280 characters. An AI judge compares entries two at a time and picks the funnier one, so specific, vivid excuses beat generic ones.
 
